@@ -1,0 +1,67 @@
+# Build results
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains IDE
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+*.nuget.props
+*.nuget.targets
+packages/
+.nuget/
+
+# Dotnet artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Database
+*.mdf
+*.ldf
+*.ndf
+
+# Entity Framework migrations (optional: only if you don’t want to version them)
+#migrations/
+
+# Secrets
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+
+# Publish
+publish/
+*.pubxml
+*.publishproj
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Other
+node_modules/
